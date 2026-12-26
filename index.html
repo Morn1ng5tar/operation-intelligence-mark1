@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f7fb" />
+  <title>Northstar AI | Operations Intelligence</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="ui.css" />
+  <link rel="stylesheet" href="responsive-ui.css" />
+  <link rel="stylesheet" href="modules.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="brand-mark">N</span><span>northstar<span class="brand-sub">AI OPERATIONS</span></span></a>
+    <div class="workspace-label">WORKSPACE</div>
+    <button class="client-switcher" id="clientSwitcher"><span class="client-avatar">AC</span><span><b id="activeClientName">Acme Commerce</b><small>Client workspace</small></span><span class="chevron">⌄</span></button>
+    <nav id="sideNav">
+      <a class="nav-link active" href="#overview" data-page="overview"><span>◫</span> Overview</a>
+      <a class="nav-link" href="#assessment" data-page="assessment"><span>⌕</span> Workflow assessment</a>
+      <a class="nav-link" href="#opportunities" data-page="opportunities"><span>✣</span> AI opportunities <i id="oppNavCount">6</i></a>
+      <a class="nav-link" href="#market" data-page="market"><span>◎</span> Market intelligence</a>
+      <a class="nav-link" href="#creative" data-page="creative"><span>✳</span> Creative studio</a>
+      <a class="nav-link" href="#automations" data-page="automations"><span>↻</span> Automations</a>
+      <a class="nav-link" href="#partnerships" data-page="partnerships"><span>◇</span> Partnerships</a>
+      <a class="nav-link" href="#profit" data-page="profit"><span>▥</span> Profit & BI</a>
+      <a class="nav-link" href="#roadmap" data-page="roadmap"><span>▤</span> Roadmap</a>
+      <a class="nav-link" href="#delivery" data-page="delivery"><span>◷</span> Delivery plan</a>
+      <a class="nav-link" href="#reports" data-page="reports"><span>▧</span> Reports</a>
+      <a class="nav-link" href="#settings" data-page="settings"><span>⚙</span> Settings</a>
+    </nav>
+    <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">?</div><b>Need a hand?</b><p>Review your assessment with your consultant.</p><button id="contactBtn">Contact consultant <span>↗</span></button></div><button class="profile" id="profileBtn"><div class="profile-avatar">JD</div><span><b>Jordan Davis</b><small>Consultant</small></span><span class="dots">•••</span></button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="breadcrumbs" id="breadcrumbs">Clients <span>/</span> Acme Commerce <span>/</span> Overview</div><div class="top-actions"><label class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search this workspace" aria-label="Search this workspace" /><kbd>⌘ K</kbd></label><span class="saved" id="savedStatus"><i></i> All changes saved</span><button class="backend-connect" id="backendConnect" data-backend-action="connect">Local demo · Connect</button><button class="icon-button" id="notificationsBtn" aria-label="Notifications">♧<em></em></button><button class="mini-avatar" id="miniProfile">JD</button></div></header>
+    <div id="appRoot" aria-live="polite"></div>
+    <footer>Northstar AI <span>·</span> Client workspace <span>·</span> Demo data stays in this browser</footer>
+  </main>
+  <dialog id="modal"><div class="modal-head"><div><div class="eyebrow" id="modalEyebrow">ASSESSMENT WORKSPACE</div><h2 id="modalTitle">Add record</h2></div><button class="close-modal" aria-label="Close">×</button></div><form id="modalForm"></form></dialog>
+  <dialog id="searchModal" class="search-dialog"><label class="search-box"><span>⌕</span><input id="commandSearch" placeholder="Search pages, clients, and actions…" autocomplete="off"/><kbd>ESC</kbd></label><div id="searchResults"></div></dialog>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+  <script src="modules.js"></script>
+  <script src="backend-client.js"></script>
+</body>
+</html>
